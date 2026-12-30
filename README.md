@@ -123,9 +123,7 @@ Before real-world deployment, conduct independent testing, validate alert delive
 
 ## Contributing
 
-Contributions are welcome. If you find a bug or have a feature suggestion, open an issue describing the problem, expected behavior, and reproduction steps.
-
-For code changes, open a pull request with a clear description and relevant testing details.
+This project is publicly available for viewing. External contributions and licensing terms are currently under discussion by the project team
 
 ## License
 
